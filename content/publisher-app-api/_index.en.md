@@ -2,7 +2,7 @@
 title: Publisher Applications
 date: 2020-09-08
 weight: 6
-pre: "<b>2. </b>"
+menuPre: "<b>2. </b>"
 description : "Publisher's application informations. application id, application name, platform"
 ---
 

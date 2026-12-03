@@ -1,19 +1,19 @@
 ---
-title: Adjust Raw Data Export Settings
+title: Adjust Cloud Storage Settings
 date: 2020-09-08
 weight: 7
-pre: "<b>3. </b>"
-description : "You can see UA's user install information on the dashboard with adjust raw data export settings"
+menuPre: "<b>3. </b>"
+description : "You can see UA's user install information on the dashboard with adjust cloud storage settings"
 ---
 
-{{% notice info %}}
-You can find Adjust SDK integration document on their [help page](https://help.adjust.com/en/sdk).
-{{% /notice %}}
+{{% callout style="info" %}}
+You can find Adjust SDK integration document on their [help page](https://help.adjust.com/en/article/integrate-adjust-sdk).
+{{% /callout %}}
 
 With this raw data export settings, we'll able to get paid campaign installs from Adjust.
 We need the APP token of the application and API token
 
-{{% notice warning %}}
+{{% callout style="warning" %}}
 **Facebook Campaigns**
 
 On October 29th 2021, Facebook deprecated their Advanced Mobile Measurement (AMM) program. This means that Facebook Marketing Partners and advertisers may not receive device-level campaign data for any iOS users attributed to Facebook, and only partial data for Android users. This is enforced regardless of the user's ATT status.
@@ -25,12 +25,12 @@ For ANDROID apps:
 * You have to do some extra steps
 
 1. Set up install referrer
-https://help.adjust.com/en/article/get-started-android-sdk#set-up-install-referrer
-2. Campaign metadata is appended to the Install Referrer in an encrypted format. To read the metadata, you need to use a Facebook-provided [decryption key](https://help.adjust.com/en/article/facebook-raw-data-reporting-for-android#set-up-the-install-referrer-solution) for your app.
-3. Add `{fb_install_referrer}` csv definition if not exist on adjust dashboard -> app all settings -> raw data export -> csv upload -> CSV DEFINITION
+https://dev.adjust.com/en/sdk/android/#set-up-install-referrer
+2. Campaign metadata is appended to the Install Referrer in an encrypted format. To read the metadata, you need to use a Facebook-provided [decryption key](https://help.adjust.com/en/article/facebook-raw-data-reporting-for-android#set-up-the-install-referrer) for your app.
+3. Add `{fb_install_referrer}` csv definition if not exist on Adjust Dashboard -> AppView -> All apps -> Cloud storage -> Format your CSV data -> CSV header
 
-For more details, please check [adjust help page document](https://help.adjust.com/en/article/facebook-raw-data-reporting-for-android#set-up-the-install-referrer-solution)
-{{% /notice %}}
+For more details, please check [adjust help page document](https://help.adjust.com/en/article/facebook-raw-data-reporting-for-android#set-up-the-install-referrer)
+{{% /callout %}}
 
 ### APP token and API token Settings
 
@@ -38,25 +38,25 @@ For more details, please check [adjust help page document](https://help.adjust.c
 
  - Adjust Dashboard Menu -> My Account -> User Details
    - The Adjust APIs are available to all clients on a **Business Pro package or above**. For more details please 
-      check [adjust help page document](https://help.adjust.com/en/article/api-authentication)
+      check [adjust help page document](https://dev.adjust.com/en/api/rs-api/authentication/)
 
-{{% expand "API Token for Admin Users" "false" %}}    
+{{< details summary="API Token for Admin Users" >}}
 1. Open your Adjust dashboard.
 1. Click on the menu icon in the top left to open the main menu.
 1. Click on My Account.
 1. In the Your Data tab that opens, find the User Details section. Click on the cog icon at the bottom of this segment to open the user details panel.
 1. In the panel that opens, click on API Token. This opens the API token panel.
 1. Copy your API token from the API Token panel.
-{{% /expand %}}
+{{< /details >}}
 
-{{% expand "API Token for Non-admin Users" "false" %}}
+{{< details summary="API Token for Non-admin Users" >}}
 **For Non-admin users, you have to give to user cost data access permission.**
 1. Open your Adjust dashboard.
 1. Click on the menu icon in the top left to open the main menu.
 1. Click on My Profile to open the user details panel.
 1. In the panel that opens, click on API Token. This opens the API token panel.
 1. Copy your API token from the API Token panel.
-{{% /expand %}}
+{{< /details >}}
 
  **2. Add API Token to Adjust Settings in Admost Dashboard**
  
@@ -81,22 +81,32 @@ For more details, please check [adjust help page document](https://help.adjust.c
 
 ![Create AWS Bucket](/amrapi/images/adjust-key.png?classes=shadow&width=20pc)
 
-**2. Add AWS S3 Bucket Information to Adjust Raw Data Export Settings**
+**2. Add AWS S3 Bucket Information to Adjust Cloud Storage Settings**
 
 - You can get your AWS Bucket information from Admost Dashboard -> Settings -> Adjust Settings. If you can't see the informations, click `Create AWS Bucket` button.
 
 ![AWS Bucket Info](/amrapi/images/aws-bucket-info.png?classes=shadow&width=20pc)
 
-- Adjust App Settings -> All Settings -> Raw Data Export -> CSV Upload -> Storage Provider -> Amazon S3 Bucket
+- Adjust Dashboard -> AppView -> All apps -> click `Cloud storage` button of your app
 
-![Adjust CSV Upload Settings](/amrapi/images/adjust-csv-upload.png?classes=shadow&width=20pc)
+![Adjust All Apps](/amrapi/images/adjust-all-apps.png?classes=shadow)
+
+- Storage settings -> Storage provider -> `Amazon S3`, Authentication method -> `IAM Access keys`
+- Fill `Access key ID`, `Secret access key` and `Bucket name` fields with `AWS Key`, `AWS Secret` and `AWS Bucket Name` values from Admost Dashboard
+
+![Adjust Storage Settings](/amrapi/images/adjust-storage-settings.png?classes=shadow)
 
 **3. Select Events for Export:** 
-- select install, reattribution and updated attribution events
+- Sending data -> Export data -> `Live`
+- Trigger -> select install, reattribution and updated attribution events
 
-![Adjust Select Event for Export](/amrapi/images/adjust-events-for-export1.png?classes=shadow&width=20pc)
+![Adjust Sending Data](/amrapi/images/adjust-sending-data.png?classes=shadow)
 
 **4. Add CSV Definition:**
+- Format your CSV data -> `Text mode` -> CSV header
+
+![Adjust CSV Format](/amrapi/images/adjust-csv-format.png?classes=shadow)
+
 - It is enough to use the csv definitions below. Just copy and paste
 
 ```text
@@ -133,15 +143,15 @@ For more details, please check [adjust help page document](https://help.adjust.c
 
 ### Adjust Partner Terms&Conditions Settings
 
-{{% notice warning %}}
+{{% callout style="warning" %}}
 If you have an UA from one of these adjust partners, you have to accept terms&conditions. It is important for us to see the content of the campaign.
-{{% /notice %}}
+{{% /callout %}}
 
 ##### 2. Twitter Terms&Conditions
 
 Ask your twitter account manager to enable the data access between your account and Adjust in Twitter’s AMM Program 
 
-* Twitter’s AMM Program via [this form](https://business.twitter.com/en/form/mact-data-opt-in.html?ref=adjust).
+* Join Twitter’s AMM Program by signing into your X (formerly Twitter) account and contacting [X Ads Support](https://ads.x.com/en/help).
 
 Also ask your adjust account manager to check `Approved By Twitter` settings.
 

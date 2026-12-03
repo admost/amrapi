@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Adjust Raw Data Export Settings :: Documentation for Admost API Services</title>
+    <link>http://localhost:1313/amrapi/en/adjust-raw-data-export/index.html</link>
+    <description>You can see UA&#39;s user install information on the dashboard with adjust raw data export settings</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="http://localhost:1313/amrapi/en/adjust-raw-data-export/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

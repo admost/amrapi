@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html id="R-html" lang="en-US" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/amrapi/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=amrapi/livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.166.0">
+    <meta name="generator" content="Relearn 9.5.2">
+    <meta name="description" content="You can get user ad revenue information with ad network">
+    <meta name="author" content="Gokhan MANKARA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Network Base Ad Revenue :: Documentation for Admost API Services">
+    <meta name="twitter:description" content="You can get user ad revenue information with ad network">
+    <meta property="og:url" content="http://localhost:1313/amrapi/en/user-revenue/user-network-base-ad-revenue/index.html">
+    <meta property="og:site_name" content="Documentation for Admost API Services">
+    <meta property="og:title" content="Network Base Ad Revenue :: Documentation for Admost API Services">
+    <meta property="og:description" content="You can get user ad revenue information with ad network">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="article">
+    <meta property="article:section" content="User Ad Revenue">
+    <meta property="article:published_time" content="2020-09-07T00:00:00+00:00">
+    <meta property="article:modified_time" content="2020-09-07T00:00:00+00:00">
+    <meta itemprop="name" content="Network Base Ad Revenue :: Documentation for Admost API Services">
+    <meta itemprop="description" content="You can get user ad revenue information with ad network">
+    <meta itemprop="datePublished" content="2020-09-07T00:00:00+00:00">
+    <meta itemprop="dateModified" content="2020-09-07T00:00:00+00:00">
+    <meta itemprop="wordCount" content="435">
+    <title>Network Base Ad Revenue :: Documentation for Admost API Services</title><link rel="shortcut icon" href="https://admost.com/img/admostfavicon.png" type="image/x-icon" />
+    <link href="/amrapi/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet" media="print" class="R-async-style"><noscript><link href="/amrapi/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet"></noscript>
+    <link href="/amrapi/css/theme.bc1e060c78bc28144f6ead12a8a029a1fb6b7e1768ed1a13b6cc66bd90ea361f.css" rel="stylesheet">
+    <link href="/amrapi/css/format-html.040c68293816b0f2daac879d44f04c6181f8d45035c3b257c28aa669e6cc594d.css" rel="stylesheet" id="R-format-style">
+    <script type="application/json" id="R-theme-config">{
+      "disableInlineCopyToClipboard": false,
+      "enableBlockCodeWrap": true,
+      "path": "/user-revenue/user-network-base-ad-revenue/index.html",
+      "relBasePath": "../../..",
+      "relBaseUri": "../../../..",
+      "themevariants": [
+        "learn"
+      ],
+      "translations": {
+        "Browser_unsupported_feature": "This browser doesn't support this feature",
+        "Change_sorting": "Change sorting",
+        "Close_graph": "Close enlarged graph",
+        "Copied_to_clipboard": "Text copied to clipboard!",
+        "Copy_to_clipboard": "Copy text to clipboard",
+        "Deleted_text_end": "End of deleted text",
+        "Deleted_text_start": "Start of deleted text",
+        "Enlarge_graph": "Enlarge graph",
+        "History_cleared": "History cleared",
+        "Inserted_text_end": "End of inserted text",
+        "Inserted_text_start": "Start of inserted text",
+        "Link_copied_to_clipboard": "Link copied to clipboard!",
+        "N_matches_on_page": "{1} matches for \"{0}\" on this page",
+        "N_results_found": "{1} results found for \"{0}\"",
+        "No_results_found": "No results found for \"{0}\"",
+        "Reset_sorting": "Reset sorting",
+        "Reset_view": "Reset view",
+        "Sort_key_ascending": "sorted at position {0}, ascending",
+        "Sort_key_descending": "sorted at position {0}, descending",
+        "Sortable_columns": "Column headers with buttons are sortable.",
+        "Sorted_by_ascending": "Sorted by \"{0}\", ascending",
+        "Sorted_by_descending": "Sorted by \"{0}\", descending",
+        "Sorting_reset": "Sorting reset!",
+        "Unsorted_by": "No longer sorted by \"{0}\"",
+        "View_reset": "View reset!"
+      }
+    }</script>
+    <script src="/amrapi/js/theme-head.1c53f922f866e4740899ac1b08549405eecdcec0ef34036676089a97230f8f3b.js"></script>
+  </head>
+  <body class="mobile-support html" data-origin="/amrapi/en/user-revenue/user-network-base-ad-revenue/index.html">
+    <a id="R-skiplink" href="#R-main">Skip to main content</a>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation"><a href="https://admost.github.io/amrapi" style="width:60%;"> <img src="https://www.admost.com/img/logo-white.svg"
+        alt="logo-white"></a>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks default-animation">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/amrapi/en/index.html"><a class="padding" href="/amrapi/en/index.html"><i class="fa-fw fas fa-home" aria-hidden="true"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+      </div>
+      <nav id="R-content-wrapper" class="highlightable" aria-label="Menu">
+        <div id="R-scrollbar" aria-hidden="true"><div id="R-scrollbar-thumb"></div></div>
+        <div class="R-sidebarmenu R-shortcutmenu-main default-animation">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="parent " data-nav-id="/amrapi/en/user-revenue/index.html"><a class="padding default-animation" href="/amrapi/en/user-revenue/index.html"><b>1. </b>User Ad Revenue</a><ul class="collapsible-menu">
+            <li class="" data-nav-id="/amrapi/en/user-revenue/user-ad-revenue/index.html"><a class="padding" href="/amrapi/en/user-revenue/user-ad-revenue/index.html">Ad Revenue</a></li>
+            <li class="active " data-nav-id="/amrapi/en/user-revenue/user-network-base-ad-revenue/index.html"><a class="padding" href="/amrapi/en/user-revenue/user-network-base-ad-revenue/index.html" aria-current="page">Network Base Ad Revenue</a></li></ul></li>
+            <li class="" data-nav-id="/amrapi/en/publisher-app-api/index.html"><a class="padding" href="/amrapi/en/publisher-app-api/index.html"><b>2. </b>Publisher Applications</a></li>
+            <li class="" data-nav-id="/amrapi/en/adjust-raw-data-export/index.html"><a class="padding" href="/amrapi/en/adjust-raw-data-export/index.html"><b>3. </b>Adjust Raw Data Export Settings</a></li>
+            <li class="" data-nav-id="/amrapi/en/subscription/index.html"><a class="padding default-animation" href="/amrapi/en/subscription/index.html"><b>4. </b>Service Subscription Credentials &amp; Settings</a><ul class="collapsible-menu"></ul></li>
+            <li class="" data-nav-id="/amrapi/en/server-to-server/index.html"><a class="padding" href="/amrapi/en/server-to-server/index.html"><b>5. </b>Server to Server Rewarded Structure</a></li>
+            <li class="" data-nav-id="/amrapi/en/impression-revenue/index.html"><a class="padding" href="/amrapi/en/impression-revenue/index.html"><b>6. </b>Impression and Revenue API</a></li>
+            <li class="" data-nav-id="/amrapi/en/cohort-analysis/index.html"><a class="padding" href="/amrapi/en/cohort-analysis/index.html"><b>7. </b>Cohort Analysis API</a></li>
+            <li class="" data-nav-id="/amrapi/en/tag-impression/index.html"><a class="padding" href="/amrapi/en/tag-impression/index.html"><b>8. </b>Tag Impression Api</a></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts default-animation">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin" class="default-animation"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer" class="default-animation"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart" aria-hidden="true"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </nav>
+    </aside>
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <header id="R-topbar" class="default-animation">
+        <div class="topbar-wrapper default-animation">
+          <div class="topbar-sidebar-divider default-animation"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar default-animation" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-nav" type="button" title="Menu (CTRL&#43;ALT&#43;n)" aria-expanded="false"><i class="fa-fw fas fa-bars" aria-hidden="true"></i> <span class="title">Menu</span></button></span>
+            </div>
+          </div>
+          <div class="topbar-area topbar-area-middle" data-area="middle">
+            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs" data-overflow-title="Admost API Documentations &gt; User Ad Revenue &gt; Network Base Ad Revenue">
+              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/amrapi/en/index.html"><span itemprop="name">Admost API Documentations</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/amrapi/en/user-revenue/index.html"><span itemprop="name">User Ad Revenue</span></a><meta itemprop="position" content="2">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Network Base Ad Revenue</span><meta itemprop="position" content="3"></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-more default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="More" aria-expanded="false"><i class="fa-fw fas fa-ellipsis-v" aria-hidden="true"></i> <span class="title">More</span></button></span>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div id="R-main-overlay"></div>
+      <main id="R-main" class="highlightable user-revenue">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="network-base-ad-revenue">Network Base Ad Revenue</h1>
+
+<ul>
+<li>
+<p>We are providing a download link for a file even before it is available. Download the report from the api response when ready.</p>
+<ul>
+<li>
+<p>If you are getting <strong>202 http response status</strong> when making the request, your request is accepted and proccessing. Please wait a while and try to download the prepared file again.</p>
+</li>
+<li>
+<p>If you are getting <strong>404 http response status</strong> when trying to download the file. The file is not prepared yet. Please wait a while and try again.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>The download file name is generated with appID, date and timestamp</p>
+<ul>
+<li>:appID:_:date:_bynetwork_:timestamp:.tar.gz</li>
+<li>Extracted file format: csv</li>
+</ul>
+</li>
+<li>
+<p>Allows only a request per minute per application id</p>
+</li>
+<li>
+<p>By default, when a request is made twice for the same day, it returns the previously created csv file. After 4 hours, the API clear the previously created csv file. So if you want to get a new calculated csv file. you can make a rew request after 4 hours.</p>
+</li>
+<li>
+<p>If you are using attribution partner like Adjust/Appsflyer. You can increase your match score using the <code>attribution_partner</code> parameter. With this parameter you can get attribution partner device id as <code>AttributionPartnerDeviceID</code> in csv file.</p>
+</li>
+<li>
+<p>You can get the admost application id using by Admost <a href="https://admost.github.io/amrapi/publisher-app-api/" rel="external">Publisher Applications API</a></p>
+</li>
+</ul>
+<p><strong>Authentication:</strong> <strong>Bearer Token authentication.</strong></p>
+<p><strong>Method:</strong> <strong>GET</strong></p>
+<p><strong>URL:</strong> <code>https://partners.admost.com/v3/adrevenue/networkbase</code></p>
+<h4 id="request-parameters">Request Parameters:<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>date</td>
+      <td>string</td>
+      <td>YYYY-MM-DD</td>
+    </tr>
+    <tr>
+      <td>app_id</td>
+      <td>string</td>
+      <td>Application admost id</td>
+    </tr>
+    <tr>
+      <td>attribution_partner</td>
+      <td>string</td>
+      <td>Optional. Publisher attribution partner name. values: adjust, appsflyer,airbridge</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="request-example-url">Request Example URL:<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<p>https://partners.admost.com/v3/adrevenue/networkbase?app_id={application_id}&amp;date={date}</p>
+<h4 id="response-example-url">Response Example URL:<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<p>https://partners.admost.com/download/report/c9e86d87-453e-0d9a-3d00-56adc9ec4dc3_bynetwork_1554291219.tar.gz</p>
+<h4 id="response-status-codes">Response Status Codes:<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<table>
+  <thead>
+    <tr>
+      <th>Code</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>200</td>
+      <td>OK. The request has succeeded. Returns with a link to download the report</td>
+    </tr>
+    <tr>
+      <td>400</td>
+      <td>BAD REQUEST. The request must belong to two days before etc.</td>
+    </tr>
+    <tr>
+      <td>401</td>
+      <td>UNAUTHORIZED</td>
+    </tr>
+    <tr>
+      <td>429</td>
+      <td>TOO MANY REQUESTS. The user has sent too many requests in a given amount of time (&ldquo;rate limiting&rdquo;).</td>
+    </tr>
+    <tr>
+      <td>500</td>
+      <td>INTERNAL SERVER ERROR</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="report-column-description">Report Column Description<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<ul>
+<li>The report is generated with columns titles.</li>
+</ul>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>UserID</td>
+      <td>Admost user id</td>
+    </tr>
+    <tr>
+      <td>LaunchedAt</td>
+      <td>User first session time ( UTC )</td>
+    </tr>
+    <tr>
+      <td>Network</td>
+      <td>Ad network</td>
+    </tr>
+    <tr>
+      <td>Country</td>
+      <td>User country</td>
+    </tr>
+    <tr>
+      <td>IDFA</td>
+      <td>User resettable advertising ID found on iOS devices</td>
+    </tr>
+    <tr>
+      <td>IDFV</td>
+      <td>Vendor ID provided by iOS</td>
+    </tr>
+    <tr>
+      <td>GAID</td>
+      <td>Google Advertising ID.</td>
+    </tr>
+    <tr>
+      <td>AttributionPartnerDeviceID</td>
+      <td>A unique ID generated by attribution partner SDK</td>
+    </tr>
+    <tr>
+      <td>AdRevenue</td>
+      <td>Network user ad revenue</td>
+    </tr>
+    <tr>
+      <td>InterstitialImpCount</td>
+      <td>Number of interstitials seen by user</td>
+    </tr>
+    <tr>
+      <td>RewardedImpCount</td>
+      <td>Number of rewarded seen by user</td>
+    </tr>
+    <tr>
+      <td>OfferwallImpCount</td>
+      <td>Number of offerwall seen by user</td>
+    </tr>
+    <tr>
+      <td>NativeInterstitialImpCount</td>
+      <td>Number of native interstitial seen by user</td>
+    </tr>
+    <tr>
+      <td>BannerImpCount</td>
+      <td>Number of banner seen by user</td>
+    </tr>
+    <tr>
+      <td>NativeImpCount</td>
+      <td>Number of native banner seen by user</td>
+    </tr>
+    <tr>
+      <td>InterstitialImpRevenue</td>
+      <td>Interstitial Ad Revenue</td>
+    </tr>
+    <tr>
+      <td>RewardedImpRevenue</td>
+      <td>Rewarded Ad Revenue</td>
+    </tr>
+    <tr>
+      <td>OfferwallImpRevenue</td>
+      <td>Offerwall Ad Revenue</td>
+    </tr>
+    <tr>
+      <td>NativeInterstitialRevenue</td>
+      <td>Native interstitial Ad Reveue</td>
+    </tr>
+    <tr>
+      <td>BannerImpRevenue</td>
+      <td>Banner Ad Revenue</td>
+    </tr>
+    <tr>
+      <td>NativeBannerImpRevenue</td>
+      <td>Native Banner Ad Revenue</td>
+    </tr>
+    <tr>
+      <td>AppsetID</td>
+      <td>Vendor ID provided by Android</td>
+    </tr>
+  </tbody>
+</table>
+
+  <footer class="footline">
+              <i class='fa-fw fas fa-calendar-days' aria-hidden="true"></i> Sep 7, 2020
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <script src="/amrapi/js/theme.6ee936e7f3caa2fb70d11497905d439314b2783624262516783f5fe5ea884d4d.js" defer></script>
+    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false" aria-label="Notifications" popover="manual"></div>
+  </body>
+</html>

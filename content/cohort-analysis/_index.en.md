@@ -2,7 +2,7 @@
 title: Cohort Analysis API
 date: 2021-04-08
 weight: 10
-pre: "<b>7. </b>"
+menuPre: "<b>7. </b>"
 description : "Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics."
 ---
 

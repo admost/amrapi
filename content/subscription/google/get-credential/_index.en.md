@@ -109,6 +109,6 @@ Add the credential JSON that were downloaded in to `Android Store Credentials` a
 
 ![Add Google Store Credential](/amrapi/images/google-subscription-credential.png?chasses=shadow&width=20pc)
 
-{{% notice warning %}}
+{{% callout style="warning" %}}
 It can take up to 36 hours for your Play Service Credentials to work properly with the Android Developer API.
-{{% /notice %}}
+{{% /callout %}}

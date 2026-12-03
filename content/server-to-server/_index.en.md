@@ -2,7 +2,7 @@
 title: Server to Server Rewarded Structure
 date: 2020-09-09
 weight: 8
-pre: "<b>5. </b>"
+menuPre: "<b>5. </b>"
 description : "Tells how to use admost server to server validation in rewarded videos"
 ---
 

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html id="R-html" lang="en-US" dir="ltr" itemscope itemtype="http://schema.org/Article" data-r-output-format="html">
+  <head><script src="/amrapi/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=amrapi/livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="generator" content="Hugo 0.166.0">
+    <meta name="generator" content="Relearn 9.5.2">
+    <meta name="description" content="Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics.">
+    <meta name="author" content="Gokhan MANKARA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Cohort Analysis API :: Documentation for Admost API Services">
+    <meta name="twitter:description" content="Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics.">
+    <meta property="og:url" content="http://localhost:1313/amrapi/en/cohort-analysis/index.html">
+    <meta property="og:site_name" content="Documentation for Admost API Services">
+    <meta property="og:title" content="Cohort Analysis API :: Documentation for Admost API Services">
+    <meta property="og:description" content="Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta itemprop="name" content="Cohort Analysis API :: Documentation for Admost API Services">
+    <meta itemprop="description" content="Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics.">
+    <meta itemprop="datePublished" content="2021-04-08T00:00:00+00:00">
+    <meta itemprop="dateModified" content="2021-04-08T00:00:00+00:00">
+    <meta itemprop="wordCount" content="533">
+    <title>Cohort Analysis API :: Documentation for Admost API Services</title>
+    <link href="/amrapi/en/cohort-analysis/index.xml" rel="alternate" type="application/rss&#43;xml" title="Cohort Analysis API :: Documentation for Admost API Services"><link rel="shortcut icon" href="https://admost.com/img/admostfavicon.png" type="image/x-icon" />
+    <link href="/amrapi/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet" media="print" class="R-async-style"><noscript><link href="/amrapi/fonts/fontawesome/css/all.min.e0b69df26e19596d4b81bf7eb0c54b6047e7221ec18d5d4d40c11eefd3ef8a4b.css" rel="stylesheet"></noscript>
+    <link href="/amrapi/css/theme.bc1e060c78bc28144f6ead12a8a029a1fb6b7e1768ed1a13b6cc66bd90ea361f.css" rel="stylesheet">
+    <link href="/amrapi/css/format-html.040c68293816b0f2daac879d44f04c6181f8d45035c3b257c28aa669e6cc594d.css" rel="stylesheet" id="R-format-style">
+    <script type="application/json" id="R-theme-config">{
+      "disableInlineCopyToClipboard": false,
+      "enableBlockCodeWrap": true,
+      "path": "/cohort-analysis/index.html",
+      "relBasePath": "../..",
+      "relBaseUri": "../../..",
+      "themevariants": [
+        "learn"
+      ],
+      "translations": {
+        "Browser_unsupported_feature": "This browser doesn't support this feature",
+        "Change_sorting": "Change sorting",
+        "Close_graph": "Close enlarged graph",
+        "Copied_to_clipboard": "Text copied to clipboard!",
+        "Copy_to_clipboard": "Copy text to clipboard",
+        "Deleted_text_end": "End of deleted text",
+        "Deleted_text_start": "Start of deleted text",
+        "Enlarge_graph": "Enlarge graph",
+        "History_cleared": "History cleared",
+        "Inserted_text_end": "End of inserted text",
+        "Inserted_text_start": "Start of inserted text",
+        "Link_copied_to_clipboard": "Link copied to clipboard!",
+        "N_matches_on_page": "{1} matches for \"{0}\" on this page",
+        "N_results_found": "{1} results found for \"{0}\"",
+        "No_results_found": "No results found for \"{0}\"",
+        "Reset_sorting": "Reset sorting",
+        "Reset_view": "Reset view",
+        "Sort_key_ascending": "sorted at position {0}, ascending",
+        "Sort_key_descending": "sorted at position {0}, descending",
+        "Sortable_columns": "Column headers with buttons are sortable.",
+        "Sorted_by_ascending": "Sorted by \"{0}\", ascending",
+        "Sorted_by_descending": "Sorted by \"{0}\", descending",
+        "Sorting_reset": "Sorting reset!",
+        "Unsorted_by": "No longer sorted by \"{0}\"",
+        "View_reset": "View reset!"
+      }
+    }</script>
+    <script src="/amrapi/js/theme-head.1c53f922f866e4740899ac1b08549405eecdcec0ef34036676089a97230f8f3b.js"></script>
+  </head>
+  <body class="mobile-support html" data-origin="/amrapi/en/cohort-analysis/index.html">
+    <a id="R-skiplink" href="#R-main">Skip to main content</a>
+    <aside id="R-sidebar" class="default-animation">
+      <div id="R-header-topbar" class="default-animation"></div>
+      <div id="R-header-wrapper" class="default-animation"><a href="https://admost.github.io/amrapi" style="width:60%;"> <img src="https://www.admost.com/img/logo-white.svg"
+        alt="logo-white"></a>
+      </div>
+      <div id="R-homelinks" class="default-animation homelinks">
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-homelinks default-animation">
+          <ul class="space collapsible-menu">
+            <li class="" data-nav-id="/amrapi/en/index.html"><a class="padding" href="/amrapi/en/index.html"><i class="fa-fw fas fa-home" aria-hidden="true"></i> Home</a></li>
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-headercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+      </div>
+      <nav id="R-content-wrapper" class="highlightable" aria-label="Menu">
+        <div id="R-scrollbar" aria-hidden="true"><div id="R-scrollbar-thumb"></div></div>
+        <div class="R-sidebarmenu R-shortcutmenu-main default-animation">
+          <ul class="enlarge morespace collapsible-menu">
+            <li class="" data-nav-id="/amrapi/en/user-revenue/index.html"><a class="padding default-animation" href="/amrapi/en/user-revenue/index.html"><b>1. </b>User Ad Revenue</a><ul class="collapsible-menu"></ul></li>
+            <li class="" data-nav-id="/amrapi/en/publisher-app-api/index.html"><a class="padding" href="/amrapi/en/publisher-app-api/index.html"><b>2. </b>Publisher Applications</a></li>
+            <li class="" data-nav-id="/amrapi/en/adjust-raw-data-export/index.html"><a class="padding" href="/amrapi/en/adjust-raw-data-export/index.html"><b>3. </b>Adjust Raw Data Export Settings</a></li>
+            <li class="" data-nav-id="/amrapi/en/subscription/index.html"><a class="padding default-animation" href="/amrapi/en/subscription/index.html"><b>4. </b>Service Subscription Credentials &amp; Settings</a><ul class="collapsible-menu"></ul></li>
+            <li class="" data-nav-id="/amrapi/en/server-to-server/index.html"><a class="padding" href="/amrapi/en/server-to-server/index.html"><b>5. </b>Server to Server Rewarded Structure</a></li>
+            <li class="" data-nav-id="/amrapi/en/impression-revenue/index.html"><a class="padding" href="/amrapi/en/impression-revenue/index.html"><b>6. </b>Impression and Revenue API</a></li>
+            <li class="active " data-nav-id="/amrapi/en/cohort-analysis/index.html"><a class="padding" href="/amrapi/en/cohort-analysis/index.html" aria-current="page"><b>7. </b>Cohort Analysis API</a></li>
+            <li class="" data-nav-id="/amrapi/en/tag-impression/index.html"><a class="padding" href="/amrapi/en/tag-impression/index.html"><b>8. </b>Tag Impression Api</a></li>
+          </ul>
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-shortcuts default-animation">
+          <ul class="space collapsible-menu">
+          </ul>
+        </div>
+        <div id="R-footer-margin" class="default-animation"></div>
+        <div class="R-menu-divider default-animation">
+          <hr class="padding default-animation">
+        </div>
+        <div class="R-sidebarmenu R-shortcutmenu-footercontrols default-animation">
+          <ul class="">
+          </ul>
+        </div>
+<div id="R-footer" class="default-animation"><p>Built with <a href="https://github.com/McShelby/hugo-theme-relearn" title="love"><i class="fas fa-heart" aria-hidden="true"></i></a> by <a href="https://gohugo.io/">Hugo</a></p></div>
+      </nav>
+    </aside>
+    <div id="R-body" class="default-animation">
+      <div id="R-body-overlay"></div>
+      <header id="R-topbar" class="default-animation">
+        <div class="topbar-wrapper default-animation">
+          <div class="topbar-sidebar-divider default-animation"></div>
+          <div class="topbar-area topbar-area-start" data-area="start">
+            <div class="topbar-button topbar-button-sidebar default-animation" data-content-empty="disable" data-width-s="show" data-width-m="hide" data-width-l="hide" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-nav" type="button" title="Menu (CTRL&#43;ALT&#43;n)" aria-expanded="false"><i class="fa-fw fas fa-bars" aria-hidden="true"></i> <span class="title">Menu</span></button></span>
+            </div>
+          </div>
+          <div class="topbar-area topbar-area-middle" data-area="middle">
+            <nav class="topbar-breadcrumbs breadcrumbs highlightable" aria-label="Breadcrumbs" data-overflow-title="Admost API Documentations &gt; Cohort Analysis API">
+              <ol itemscope itemtype="http://schema.org/BreadcrumbList"><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class=""><a itemprop="item" href="/amrapi/en/index.html"><span itemprop="name">Admost API Documentations</span></a><meta itemprop="position" content="1">&nbsp;>&nbsp;</li><li itemscope itemtype="https://schema.org/ListItem" itemprop="itemListElement" class="" aria-current="page"><span itemprop="name">Cohort Analysis API</span><meta itemprop="position" content="2"></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-area topbar-area-end" data-area="end">
+            <div class="topbar-button topbar-button-more default-animation" data-content-empty="hide" data-width-s="show" data-width-m="show" data-width-l="show" data-title-width-s="hide" data-title-width-m="hide" data-title-width-l="hide">
+<span class="btn cstyle button link noborder interactive"><button data-button-action="toggle-flyout" type="button" title="More" aria-expanded="false"><i class="fa-fw fas fa-ellipsis-v" aria-hidden="true"></i> <span class="title">More</span></button></span>
+              <div class="topbar-content">
+                <div class="topbar-content-wrapper">
+                  <div class="topbar-area topbar-area-more" data-area="more">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div id="R-main-overlay"></div>
+      <main id="R-main" class="highlightable cohort-analysis">
+        <div class="flex-block-wrapper">
+<article class="default">
+  <header class="headline">
+  </header>
+
+<h1 id="cohort-analysis-api">Cohort Analysis API</h1>
+
+<p><strong>Endpoint:</strong> <code>http://amr-api.admost.com/api/publisher/v1/cohort</code></p>
+<p><strong>METHOD</strong> : POST</p>
+<h4 id="request-parameters">Request Parameters<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>apiKey</td>
+      <td>string</td>
+      <td>Publisher&rsquo;s token</td>
+    </tr>
+    <tr>
+      <td>startdate</td>
+      <td>string</td>
+      <td>Start date (yyyy-MM-dd)</td>
+    </tr>
+    <tr>
+      <td>enddate</td>
+      <td>string</td>
+      <td>End date    (yyyy-MM-dd)</td>
+    </tr>
+    <tr>
+      <td>groupBy</td>
+      <td>string</td>
+      <td>Comma seperated values (day, week, month, app, country, source, campaign, adgroup, creative, source_type, test)</td>
+    </tr>
+    <tr>
+      <td>apps</td>
+      <td>string</td>
+      <td>Filters app ids (comma seperated, can be found on Admost Dashboard -&gt; My Apps)</td>
+    </tr>
+    <tr>
+      <td>appType</td>
+      <td>string</td>
+      <td>Filters app type (Allowed values (&ldquo;android&rdquo;,&ldquo;ios&rdquo;))</td>
+    </tr>
+    <tr>
+      <td>userType</td>
+      <td>string</td>
+      <td>Filters user type (Allowed values (&ldquo;organic&rdquo;,&ldquo;paid&rdquo;))</td>
+    </tr>
+    <tr>
+      <td>revenueType</td>
+      <td>string</td>
+      <td>Filters revenue type (Allowed values (&ldquo;adRevenue&rdquo;,&ldquo;inAppPurchase&rdquo;))</td>
+    </tr>
+    <tr>
+      <td>countries</td>
+      <td>string</td>
+      <td>Filters countries (comma seperated, ISO 3166-1 alpha-2 )</td>
+    </tr>
+    <tr>
+      <td>countryIn</td>
+      <td>string</td>
+      <td>Determines how the values of previous parameter is used, Allowed values (&ldquo;in&rdquo;,&ldquo;notin&rdquo;), &ldquo;in&rdquo; is default</td>
+    </tr>
+    <tr>
+      <td>sources</td>
+      <td>string</td>
+      <td>Filters sources (comma seperated)</td>
+    </tr>
+    <tr>
+      <td>sourceIn</td>
+      <td>string</td>
+      <td>Determines how the values of previous parameter is used, Allowed values (&ldquo;in&rdquo;,&ldquo;notin&rdquo;), &ldquo;in&rdquo; is default</td>
+    </tr>
+    <tr>
+      <td>campaigns</td>
+      <td>string</td>
+      <td>Filters campaigns (comma seperated)</td>
+    </tr>
+    <tr>
+      <td>adgroups</td>
+      <td>string</td>
+      <td>Filters adgroups (comma seperated)</td>
+    </tr>
+    <tr>
+      <td>creatives</td>
+      <td>string</td>
+      <td>Filters creatives (comma seperated)</td>
+    </tr>
+    <tr>
+      <td>tests</td>
+      <td>string</td>
+      <td>Filters A/B tests (comma seperated)</td>
+    </tr>
+    <tr>
+      <td>minCohortSize</td>
+      <td>integer</td>
+      <td>Filters cohort size which are greater than the value specified</td>
+    </tr>
+    <tr>
+      <td>revenueCostRatioDay</td>
+      <td>integer</td>
+      <td>Filters rows which has day N revenue/cost ratio greater or less than following parameter</td>
+    </tr>
+    <tr>
+      <td>revenueCostRatioPercent</td>
+      <td>integer</td>
+      <td>Filters rows which has day N revenue/cost ratio greater or less than specified %</td>
+    </tr>
+    <tr>
+      <td>revenueCostRatioType</td>
+      <td>integer</td>
+      <td>Allowed values(&ldquo;min&rdquo;,&ldquo;max&rdquo;)</td>
+    </tr>
+    <tr>
+      <td>retentionFilterDay</td>
+      <td>string</td>
+      <td>Filters rows which has day N retention greater or less than following parameter</td>
+    </tr>
+    <tr>
+      <td>retentionFilterPercent</td>
+      <td>integer</td>
+      <td>Filters rows which has day N retention greater or less than specified %</td>
+    </tr>
+    <tr>
+      <td>retentionFilterType</td>
+      <td>string</td>
+      <td>Allowed values(&ldquo;min&rdquo;,&ldquo;max&rdquo;)</td>
+    </tr>
+    <tr>
+      <td>currency</td>
+      <td>string</td>
+      <td>Currency, ISO 4217 alpha-3, Default value USD</td>
+    </tr>
+    <tr>
+      <td>showExpected</td>
+      <td>boolean</td>
+      <td>Allowed values (true,false)</td>
+    </tr>
+    <tr>
+      <td>showAllDays</td>
+      <td>boolean</td>
+      <td>Allowed values (true,false)</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="request-example">Request Example<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>curl --location --request POST &#39;http://amr-api.admost.com/api/publisher/v1/cohort&#39; \
+</span></span><span style="display:flex;"><span>--header &#39;Content-Type: application/json&#39; \
+</span></span><span style="display:flex;"><span>--data-raw &#39;{
+</span></span><span style="display:flex;"><span>    &#34;apps&#34; : &#34;13236a79-3769-4de0-a8b2-bfedcb2ebc36,32a70329-1971-4934-81fc-c926710fec46&#34;,
+</span></span><span style="display:flex;"><span>    &#34;apiKey&#34;:&#34;hdxpKfQmttuYK557GH2hWf1Lg2ad6c6b&#34;,
+</span></span><span style="display:flex;"><span>    &#34;startDate&#34;:&#34;2021-04-01&#34;,
+</span></span><span style="display:flex;"><span>    &#34;endDate&#34;:&#34;2021-04-07&#34;,
+</span></span><span style="display:flex;"><span>    &#34;groupBy&#34;:&#34;day,app&#34;,
+</span></span><span style="display:flex;"><span>    &#34;minCohortSize&#34; : 500,
+</span></span><span style="display:flex;"><span>    &#34;showAllDays&#34; : true,
+</span></span><span style="display:flex;"><span>    &#34;countries&#34; : &#34;US,UK&#34;
+</span></span><span style="display:flex;"><span>}&#39;</span></span></code></pre></div>
+<h4 id="response-example">Response Example<span class="btn cstyle anchor copyanchor scrollanchor link noborder notitle interactive"><button type="button" title="Copy link to clipboard" aria-label="Copy link to clipboard"><i class="fa-fw fas fa-link fa-lg" aria-hidden="true"></i></button></span></h4>
+<div class="highlight actionbar-wrapper wrap-code" dir="auto"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>{
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;rows&#34;</span>: [
+</span></span><span style="display:flex;"><span>        {
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;date&#34;</span>: <span style="color:#e6db74">&#34;2021-04-01&#34;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;app&#34;</span>: <span style="color:#e6db74">&#34;13236a79-3769-4de0-a8b2-bfedcb2ebc36&#34;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;cost&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;ecpi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;impression_ua&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;ecpm_ua&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.4560423169992503</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;profit&#34;</span>: <span style="color:#ae81ff">0.4560423169992503</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;paying_users&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;days&#34;</span>: [
+</span></span><span style="display:flex;"><span>                {
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0053</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">100.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.053355720999409183</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">10.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">30.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">0.2</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">2.5</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>                },
+</span></span><span style="display:flex;"><span>                {
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0175</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">60.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">6</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.17509613351213407</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">16.666666666666668</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">50.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">0.66666666666666663</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">5.666666666666667</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>                },
+</span></span><span style="display:flex;"><span>                {
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0247</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">50.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">5</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.24746051454861129</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">20.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">60.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">0.4</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">4.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">2</span>
+</span></span><span style="display:flex;"><span>                },
+</span></span><span style="display:flex;"><span>                {
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">10</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0273</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">40.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">4</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.272978108058449</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">50.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">3.25</span>,
+</span></span><span style="display:flex;"><span>                    <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">3</span>
+</span></span><span style="display:flex;"><span>                }
+</span></span><span style="display:flex;"><span>				<span style="color:#960050;background-color:#1e0010">...</span>
+</span></span><span style="display:flex;"><span>            ]
+</span></span><span style="display:flex;"><span>        },
+</span></span><span style="display:flex;"><span>        {
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;date&#34;</span>: <span style="color:#e6db74">&#34;2021-04-02&#34;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;app&#34;</span>: <span style="color:#e6db74">&#34;32a70329-1971-4934-81fc-c926710fec46&#34;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">9</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;cost&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;ecpi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;impression_ua&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;ecpm_ua&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.26141788889868828</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;profit&#34;</span>: <span style="color:#ae81ff">0.26141788889868828</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;paying_users&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;days&#34;</span>: [
+</span></span><span style="display:flex;"><span>                {
+</span></span><span style="display:flex;"><span>				<span style="color:#960050;background-color:#1e0010">...</span>
+</span></span><span style="display:flex;"><span>				}
+</span></span><span style="display:flex;"><span>            ]
+</span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>    ],
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;mean&#34;</span>: {
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;install&#34;</span>: <span style="color:#ae81ff">73</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;cost&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;ecpi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;impression_ua&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;ecpm_ua&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">1.6675287341379905</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;profit&#34;</span>: <span style="color:#ae81ff">1.6675287341379905</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;paying_users&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">&#34;days&#34;</span>: [
+</span></span><span style="display:flex;"><span>            {
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">73</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0058</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">100.0</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">73</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.41995835787414187</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">15.068493150684931</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">27.397260273972602</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">1.3561643835616439</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">2.7123287671232879</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>            },
+</span></span><span style="display:flex;"><span>            {
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;install_count&#34;</span>: <span style="color:#ae81ff">73</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;arpu&#34;</span>: <span style="color:#ae81ff">0.0132</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;retention&#34;</span>: <span style="color:#ae81ff">39.726027397260275</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;user_count&#34;</span>: <span style="color:#ae81ff">29</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;revenue&#34;</span>: <span style="color:#ae81ff">0.962708437683715</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;roi&#34;</span>: <span style="color:#ae81ff">0.0</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;converted&#34;</span>: <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;rv_engagement&#34;</span>: <span style="color:#ae81ff">41.379310344827587</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;int_engagement&#34;</span>: <span style="color:#ae81ff">51.724137931034484</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;rv_imp_over_user&#34;</span>: <span style="color:#ae81ff">1.1724137931034482</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;int_imp_over_user&#34;</span>: <span style="color:#ae81ff">7.9655172413793105</span>,
+</span></span><span style="display:flex;"><span>                <span style="color:#f92672">&#34;day&#34;</span>: <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>            }
+</span></span><span style="display:flex;"><span>			<span style="color:#960050;background-color:#1e0010">...</span>
+</span></span><span style="display:flex;"><span>        ]
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
+
+  <footer class="footline">
+              <i class='fa-fw fas fa-calendar-days' aria-hidden="true"></i> Apr 8, 2021
+  </footer>
+</article>
+        </div>
+      </main>
+    </div>
+    <script src="/amrapi/js/theme.6ee936e7f3caa2fb70d11497905d439314b2783624262516783f5fe5ea884d4d.js" defer></script>
+    <div id="toast-container" role="status" aria-live="polite" aria-atomic="false" aria-label="Notifications" popover="manual"></div>
+  </body>
+</html>

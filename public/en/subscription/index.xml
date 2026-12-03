@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Service Subscription Credentials &amp; Settings :: Documentation for Admost API Services</title>
+    <link>http://localhost:1313/amrapi/en/subscription/index.html</link>
+    <description>We need credential for Admost subscription tracking. Tells how to get credential from stores.</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate>Mon, 07 Feb 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/amrapi/en/subscription/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apple</title>
+      <link>http://localhost:1313/amrapi/en/subscription/apple/index.html</link>
+      <pubDate>Tue, 08 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/amrapi/en/subscription/apple/index.html</guid>
+      <description>Tells how to get credential and activate realtime subscription notification in apple store</description>
+    </item>
+    <item>
+      <title>Google</title>
+      <link>http://localhost:1313/amrapi/en/subscription/google/index.html</link>
+      <pubDate>Tue, 08 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/amrapi/en/subscription/google/index.html</guid>
+      <description>Tells how to get credential and activate realtime subscription notification in google play</description>
+    </item>
+    <item>
+      <title>Huawei</title>
+      <link>http://localhost:1313/amrapi/en/subscription/huawei/index.html</link>
+      <pubDate>Mon, 07 Feb 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/amrapi/en/subscription/huawei/index.html</guid>
+      <description>Tells how to get app id  and app secret from huawei developer console</description>
+    </item>
+  </channel>
+</rss>

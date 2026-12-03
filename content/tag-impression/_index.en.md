@@ -2,7 +2,7 @@
 title: Tag Impression Api
 date: 2022-07-01
 weight: 11
-pre: "<b>8. </b>"
+menuPre: "<b>8. </b>"
 description : "You can get impression and estimated revenue data by tags."
 ---
 

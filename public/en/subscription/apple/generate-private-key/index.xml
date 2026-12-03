@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Generate JWT Token For Apple Subscriptions :: Documentation for Admost API Services</title>
+    <link>http://localhost:1313/amrapi/en/subscription/apple/generate-private-key/index.html</link>
+    <description>Create API keys you use to sign JSON Web Tokens and authorize API requests</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <atom:link href="http://localhost:1313/amrapi/en/subscription/apple/generate-private-key/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

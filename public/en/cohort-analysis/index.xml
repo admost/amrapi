@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cohort Analysis API :: Documentation for Admost API Services</title>
+    <link>http://localhost:1313/amrapi/en/cohort-analysis/index.html</link>
+    <description>Cohort Analysis gives you the option to segregate this group of people according to different groupings and see multiple metrics.</description>
+    <generator>Hugo</generator>
+    <language>en-US</language>
+    <lastBuildDate></lastBuildDate>
+    <atom:link href="http://localhost:1313/amrapi/en/cohort-analysis/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

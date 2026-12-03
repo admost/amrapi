@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(hugo version *)",
+      "Bash(git submodule *)",
+      "Bash(curl -sIL -o /dev/null -w \"%{http_code}\\\\n\" https://github.com/gohugoio/hugo/releases/download/v0.166.0/hugo_extended_0.166.0_linux-amd64.deb)",
+      "Bash(hugo --minify -d /private/tmp/claude-501/-Users-gokhan--claude-spares-spare-gX94T0/14dc6025-eb6c-461e-80a5-5adf5fde6229/scratchpad/public)"
+    ]
+  }
+}

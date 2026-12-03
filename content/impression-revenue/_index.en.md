@@ -2,7 +2,7 @@
 title: Impression and Revenue API
 date: 2021-03-01
 weight: 9
-pre: "<b>6. </b>"
+menuPre: "<b>6. </b>"
 description : "You can get placement and country base impression and revenue data"
 ---
 

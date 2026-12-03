@@ -1,5 +1,5 @@
 baseURL = "/amrapi/"
-languageCode = "en-US"
+locale = "en-US"
 defaultContentLanguage = "en"
 
 title = "Admost API Documentation"
@@ -9,20 +9,21 @@ metaDataFormat = "yaml"
 defaultContentLanguageInSubdir= true
 
 [params]
-  description = "Documentation for Admost API Services"
-  author = "Gokhan MANKARA"
   showVisitedLinks = false
   disableBreadcrumb = false
   disableNextPrev = true
-  disableSearch = true
+  search = false
   themeVariant = "learn"
+
+[params.author]
+  name = "Gokhan MANKARA"
 
 
 [outputs]
-home = [ "HTML", "RSS", "JSON"]
+home = [ "HTML", "RSS"]
 
 [Languages]
 [Languages.en]
 title = "Documentation for Admost API Services"
 weight = 1
-languageName = "English"
+label = "English"
